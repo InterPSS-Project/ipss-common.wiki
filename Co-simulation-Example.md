@@ -1,0 +1,1 @@
+![](https://github.com/InterPSS-Project/ipss-common/blob/master/ipss.tutorial/docs/image/co-simulation.png)
