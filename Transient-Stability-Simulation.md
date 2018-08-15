@@ -11,7 +11,7 @@ As shown in the above figure, currently there are three types of output result h
 * **TextSimuOutputHandler**
 
 This type of simulaiton result output handlers is for outputing the simulation results as text. The text could be printed on your local screen or saved to a text file. Here is a simple implementation example 
-[extSimuOutputHandler.java](https://github.com/InterPSS-Project/ipss-plugin/blob/master/ipss.plugin.dstab/src/org/interpss/dstab/output/TextSimuOutputHandler.java).
+[TextSimuOutputHandler.java](https://github.com/InterPSS-Project/ipss-plugin/blob/master/ipss.plugin.dstab/src/org/interpss/dstab/output/TextSimuOutputHandler.java).
  
 * **SimuDatabaseOutputHandler**
 
