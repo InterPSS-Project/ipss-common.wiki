@@ -5,7 +5,7 @@
 
 #### InterPSS Development Tutorial Document
  * [Google Doc](https://docs.google.com/document/d/1M2ZtDzVyuizGv3M3qwAUgRx82K4WSCmuppT6rPMux9M/edit)
- * [PDF](https://github.com/InterPSS-Project/ipss-common/blob/master/ipss.tutorial/docs/InterPSSApplicationandDevelopmenttutorial.pdf)
+ * [PDF](https://github.com/InterPSS-Project/ipss-common/blob/master/ipss.tutorial/docs/InterPSS%20Application%20and%20Development%20tutorial.pdf)
 
 #### InterPSS Sample Project
  * [ipss.sample](https://github.com/InterPSS-Project/ipss-plugin/tree/master/ipss.sample)
